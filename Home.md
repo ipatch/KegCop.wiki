@@ -3,7 +3,7 @@
 # How it works<br />
 An iPod Touch 5G communicates with a BLuno microcontroller via Bluetooth 4.0 Low Energy, which interfaces with a flowmeter and a solenoid cut off valve.<br />
 https://www.youtube.com/watch?v=1a6hxUb3zfU<br />
-<iframe width="560" height="315" src="//www.youtube.com/embed/1a6hxUb3zfU" frameborder="0" allowfullscreen></iframe>
+[![Alt text for your video](http://img.youtube.com/vi/T-D1KVIuvjA/0.jpg)](http://www.youtube.com/watch?v=T-D1KVIuvjA)
 # Hardware
 * [Bluno](http://www.dfrobot.com/index.php?route=product/product&search=BLUNO&description=true&product_id=1044)
 * [SF800](http://www.swissflow.com/sf800.html)

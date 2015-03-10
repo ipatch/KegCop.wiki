@@ -1,6 +1,6 @@
 # How to Contribute?
 
-If you so desire to contribute to the development of KegCop, follow the steps listet below.
+If you so desire to contribute to the development of KegCop, follow the steps listed below.
 
 ## Steps
 1. Fork the repo, click the little fork button in the upper right hand corner of the project page.

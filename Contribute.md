@@ -12,5 +12,5 @@ If you so desire to contribute to the development of KegCop, follow the steps li
     sudo gem install cocoapods
 
 4. After installing cocoapods run the following commands in the root of the project.<br />
-    pod setup
+    pod setup<br />
     pod install

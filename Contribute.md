@@ -14,3 +14,5 @@ If you so desire to contribute to the development of KegCop, follow the steps li
 4. After installing cocoapods run the following commands in the root of the project.<br />
     pod setup<br />
     pod install
+
+5. Your then going to want to open the "KegCop.xcworkspace" to start working on the KegCop project in Xcode.

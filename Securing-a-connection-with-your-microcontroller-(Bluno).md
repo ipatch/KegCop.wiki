@@ -1,0 +1,1 @@
+This document will outline the steps necessary to secure your connection with your microcontroller, thus only allowing one device to connect to your microcontroller.

@@ -1,3 +1,3 @@
 This document will outline the steps necessary to secure your connection with your microcontroller, thus only allowing one device to connect to your microcontroller.
 
-Note: Currently the Bluno cannot uniquely pair with an iOS device based on MAC address.  The unique pairing works on Android, but an iOS device prints the following [error messages](https://gist.github.com/ipatch/ee45fbcf4cd10c27d3ac).  A [thread](http://www.dfrobot.com/forum/viewtopic.php?f=2&t=1366) has been started over at the Bluno / DFRobot forum concerning this issue.
+_Note:_ Currently the Bluno cannot uniquely pair with an iOS device based on MAC address.  The unique pairing works on Android, but an iOS device prints the following [error messages](https://gist.github.com/ipatch/ee45fbcf4cd10c27d3ac).  A [thread](http://www.dfrobot.com/forum/viewtopic.php?f=2&t=1366) has been started over at the Bluno / DFRobot forum concerning this issue.

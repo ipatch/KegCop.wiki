@@ -21,4 +21,4 @@ pod setup
 ```
 pod install
 ```
-5. Your then going to want to open the "KegCop.xcworkspace" to start working on the KegCop project in Xcode.
+5. Your then going to want to open the `KegCop.xcworkspace` to start working on the KegCop project in Xcode.

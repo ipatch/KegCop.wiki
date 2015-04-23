@@ -7,7 +7,7 @@ If you so desire to contribute to the development of KegCop, follow the steps li
 
 2. After you have forked, clone the repo with the following command,<br />
 ```
-git clone <urlOfForkedRepo>
+git clone --depth=14 <urlOfForkedRepo>
 ```
 3. After cloning the project to your local disk then, install cocoapods.<br />
 ```

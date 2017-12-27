@@ -38,4 +38,44 @@ sudo systemctl daemon-reload
 systemctl status motd
 ```
 > Now it's green and running :) The service has no systemd unit file, but systemd happily uses the script for it in /etc/init.d instead.
+For my particular use case I ssh into this box 99% of the time, so I want to have the `motd` displayed when I log in with my standard user account on the box.  So if I remember correctly, you're going to want to edit the file,
+```shell
+sudo nvim /etc/pam.d/sshd
+```
+and make sure you have the below line in there
+> session    optional     pam_motd.so  motd=/etc/motd
+Next, I made the `/etc/motd` file a symlink to `/var/run/motd` with below command,
+```shell
+sudo ln -sf /var/run/motd /etc/motd
+```
+With that set up, I was able to place custom shell script files within `/etc/update-motd.d` with a filename of `02-header` and `50-footer`.  Next make sure all the scripts are executable within the above mentioned directory by running the below command,
+```shell
+sudo chmod +x /etc/update-motd.d/*
+```
+> Note: if you don't want a particular script to run from within this directory simply remove the executable bit from the file with the below command.
+```shell
+sudo chmod -x /etc/update-motd.d/51-test
+```
+Now you should be all set up to see your custom `motd` displayed when you login to this particular box again.  So for my particular use case I have two caveats.
+1. I use [🐟🐚](https://github.com/fish-shell/fish-shell) (_fish-shell_)
+2. I want to display "motd" that is greater than 64KB in size.
+
+Well the peeps on IRC frowned upon the idea of making a `motd` greater than 64KB, and suggested I run a custom script from within `/etc/profile.d` which would lead to the script running every time I login to the box.  However I since I'm running fish shell as my default shell these scripts will not run.
+
+So I ended up creating an `/etc/environment` and putting the below line within it,
+> SHELL=/usr/bin/fish
+
+And then from reading the fish documentation, one can edit the global fish shell configuration file located within > /etc/fish/
+by running the below command,
+```shell
+sudo nvim /etc/fish/config.fish
+```
+and placing the single line within it,
+> /home/$USER/.cargo/bin/termpix --true-color /etc/environment.d/cable.jpg
+
+Pheww, take a deep breath, pat yourself on the back, and everything goes well, you should see something like the below, obviously your mileage 🏎 will vary depending on what you put in your scripts, but for my particular use case I see something like the following in my terminal now.
+
+***
+![custom-motd](https://github.com/ipatch/dotfiles/blob/master/lib/custom-motd.png)
+
 

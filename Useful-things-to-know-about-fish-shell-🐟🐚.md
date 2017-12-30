@@ -9,7 +9,7 @@ then to display a list of completions for a command, ie.<br />
 > the <kbd>tab</kbd> key must be pressed after inserting the <kbd>-</kbd> to display a list of completions.
 
 <details>
-<summary>Screenshot 📸 [💳](http://fishshell.com/assets/img/screenshots/man_completions.png)</summary>
+<summary>Screenshot 📸 <a href="http://fishshell.com/assets/img/screenshots/man_completions.png">💳</a></summary>
 <img src="https://github.com/ipatch/dotfiles/blob/master/lib/fish-tab-completions.png" alt="fish-shell-command-completions"
 </details>
 [💳](http://fishshell.com/assets/img/screenshots/man_completions.png)

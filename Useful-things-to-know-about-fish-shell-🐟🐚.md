@@ -1,0 +1,15 @@
+To display the know <kbd>tab</kbd> completions for a command within fish shell.
+```shell
+fish_update_completions
+```
+then to display a list of completions for a command, ie.<br />
+```shell
+<command> -
+```
+> the <kbd>tab</kbd> key must be pressed after inserting the <kbd>-</kbd> to display a list of completions.
+
+<details>
+<summary>Screenshot 📸</summary>
+<img src="https://github.com/ipatch/dotfiles/blob/master/lib/fish-tab-completions.png" alt="fish-shell-command-completions"
+</details>
+[💳](http://fishshell.com/assets/img/screenshots/man_completions.png)

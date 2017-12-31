@@ -29,3 +29,6 @@ if not, I suggest editing the `/etc/paths` to reflect the proper ordering.
 brew reinstall --with-httpd homebrew/php/php71
 ```
 ~~brew unlink httpd24~~ <= probably gunna want those in order to satisfy phplib requirements of weechat 🤔
+
+phplib7.so is located in the below path
+>/usr/local/Cellar/php71/7.1.12_23/libexec/apache2/libphp7.so

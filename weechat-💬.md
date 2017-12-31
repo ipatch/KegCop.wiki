@@ -27,6 +27,5 @@ if not, I suggest editing the `/etc/paths` to reflect the proper ordering.
 
 ```shell
 brew reinstall --with-httpd homebrew/php/php71
-~~brew unlink httpd24~~ <= probably gunna want those in order to satisfy phplib requirements of weechat 🤔
 ```
-
+~~brew unlink httpd24~~ <= probably gunna want those in order to satisfy phplib requirements of weechat 🤔

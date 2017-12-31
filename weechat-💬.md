@@ -11,3 +11,12 @@ If installing weechat via homebrew make sure to enable python 🐍 support
 ```shell
 brew reinstall weechat --with-python
 ```
+
+Going down the [🐇 🕳](https://gist.github.com/ipatch/e4c272395b3bea87a93779da1908dc95)
+For reasons I don't know or really care to know for the time being `cmake` needs php >= 7.0 in order to build weechat with python support ¯\_(ツ)_/¯
+I installed php7.1 via homebrew following the steps outlined [here](https://developerjack.com/blog/2016/installing-php71-with-homebrew/)
+
+Also make sure `/usr/local/sbin` is ahead of `/sbin` in $PATH which can be verified with
+```shell
+php --version
+```

@@ -34,4 +34,4 @@ phplib7.so is located in the below path
 >/usr/local/Cellar/php71/7.1.12_23/libexec/apache2/libphp7.so
 
 <hr>
-https://github.com/Homebrew/brew/blob/master/docs/How-To-Open-a-Homebrew-Pull-Request.md#formulae-related-pull-request
+[Instructions for modifying an existing 🍻 homebrew formula](https://github.com/Homebrew/brew/blob/master/docs/How-To-Open-a-Homebrew-Pull-Request.md#formulae-related-pull-request)

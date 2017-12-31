@@ -36,3 +36,5 @@ phplib7.so is located in the below path
 <hr>
 
 [Instructions for modifying an existing 🍻 homebrew formula](https://github.com/Homebrew/brew/blob/master/docs/How-To-Open-a-Homebrew-Pull-Request.md#formulae-related-pull-request)
+
+[more instructions](https://github.com/Homebrew/brew/blob/master/docs/Formula-Cookbook.md#commit)

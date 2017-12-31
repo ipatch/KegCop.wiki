@@ -22,3 +22,5 @@ Also make sure `/usr/local/sbin` is ahead of `/sbin` in $PATH which can be verif
 ```shell
 php --version
 ```
+
+if not, I suggest editing the `/etc/paths` to reflect the proper ordering.

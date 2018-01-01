@@ -42,5 +42,5 @@ phplib7.so is located in the below path
 [🖕](https://gist.github.com/ipatch/fd4e36972e19c3e168c4db7267b760a2)
 
 
-Working with other people's git repositories.
+Working with other people's git repositories.<br />
 https://help.github.com/articles/configuring-a-remote-for-a-fork/

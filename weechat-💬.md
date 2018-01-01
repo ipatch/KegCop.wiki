@@ -44,3 +44,7 @@ phplib7.so is located in the below path
 
 Working with other people's git repositories.<br />
 https://help.github.com/articles/configuring-a-remote-for-a-fork/
+
+
+PHP 💩<br />
+http://php.net/manual/en/configure.about.php

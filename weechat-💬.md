@@ -40,3 +40,7 @@ phplib7.so is located in the below path
 [more instructions](https://github.com/Homebrew/brew/blob/master/docs/Formula-Cookbook.md#commit)
 
 [🖕](https://gist.github.com/ipatch/fd4e36972e19c3e168c4db7267b760a2)
+
+
+Working with other people's git repositories.
+https://help.github.com/articles/configuring-a-remote-for-a-fork/

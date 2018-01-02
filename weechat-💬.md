@@ -1,3 +1,12 @@
+TL;DR
+
+weechat python support does not require PHP at all, explicitly turned off support for PHP in local fork of weechat.
+
+also python support will not compile using homebrew properly if multiple pythons are in the PATH.
+
+<hr>
+
+
 To toggle the buffer list, ie. the list of channels within weechat.
 ```shell
 /bar toggle buflist

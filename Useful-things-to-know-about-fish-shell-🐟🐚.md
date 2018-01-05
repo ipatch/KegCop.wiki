@@ -14,6 +14,8 @@ then to display a list of completions for a command, ie.<br />
 </details>
 <br />
 
+---
+
 To display a list of PATHs on the system
 ```shell
 pretty-path

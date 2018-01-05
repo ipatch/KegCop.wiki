@@ -13,3 +13,17 @@ then to display a list of completions for a command, ie.<br />
 <img src="https://github.com/ipatch/dotfiles/blob/master/lib/fish-tab-completions.png" alt="fish-shell-command-completions"
 </details>
 <br />
+
+To display a list of PATHs on the system
+```shell
+pretty-path
+```
+To erase a path from the outputted list
+```
+set -e PATH[<the_number_of_the_path_entry_to_delete>]
+```
+Example
+```
+set -e PATH[3]
+```
+Credit [💳](https://github.com/fish-shell/fish-shell/issues/2639#issuecomment-301896209)

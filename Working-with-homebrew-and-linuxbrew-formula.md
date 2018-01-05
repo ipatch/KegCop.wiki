@@ -15,4 +15,12 @@ set -x EDITOR /path/to/your/favorite/editor
 Example
 ```shell
 set -x EDITOR /home/linuxbrew/.linuxbrew/bin/nvim
-``` 
+```
+Then one can edit the formula of choosing with the below command,
+```shell
+brew edit <name_of_formula.rb>
+```
+Example
+```shell
+brew edit weechat.rb
+```

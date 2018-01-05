@@ -14,8 +14,15 @@ To toggle the buffer list, ie. the list of channels within weechat.
 >useful for when trying to read a description of a plugin for weechat.
 
 To auto-join a channel on the freenode server when starting weechat.
+```diff
+- /set irc.server.freenode.autojoin "#channel1,#channel2"
++ /script
+```
+* Find `autojoin.py` and press <kbd>i</kbd> then <kbd>enter</kbd> to install.
 ```shell
-/set irc.server.freenode.autojoin "#channel1,#channel2"
+/autojoin --run
+/layout store
+/save
 ```
 
 To get weechat notification center support on macOS the below weechat script helps.

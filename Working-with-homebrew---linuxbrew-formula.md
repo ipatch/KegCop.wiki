@@ -1,0 +1,18 @@
+Homebrew 🍻 formula are stored in the following location on macOS (10.12.6)
+```shell
+/usr/local/Homebrew/Library/Taps/homebrew/homebrew-core/Formula/
+```
+However, linuxbrew formula are more than likely located at the below path on Debian Jessie
+```shell
+/home/linuxbrew/.linuxbrew/Homebrew/Library/Taps/homebrew/homebrew-core/Formula/
+```
+
+To edit a formula, make sure the `$EDITOR` environment variable is set to your favorite text editor.
+ie. in the fish shell,
+```shell
+set -x EDITOR /path/to/your/favorite/editor
+```
+Example
+```shell
+set -x EDITOR /home/linuxbrew/.linuxbrew/bin/nvim
+``` 

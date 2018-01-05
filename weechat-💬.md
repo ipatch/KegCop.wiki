@@ -81,7 +81,7 @@ https://github.com/Homebrew/homebrew-php/issues/4557
 ---
 ### Weechat installation Notes using linuxbrew
 * make sure the linuxbrew implementation of `perl` is installed on the system and is properly configured in the `$PATH` ie. the linuxbrew verison `perl` is ahead of the system version of `perl` in the `$PATH`
-> Weechat will compile from source using linuxbrew, however if linuxbrew perl is not installed, Weechat will compile from source however, the `perl` plugin will fail to load when trying to load from weechat. ¯\_(ツ)_/¯
+> Weechat will compile from source using linuxbrew, however if linuxbrew perl is not installed, Weechat will compile from source however, the `perl` plugin will fail to load when trying to load from weechat. ¯\\_(ツ)_/¯
 * To install weechat from source using linuxbrew run the below command
 ```shell
 brew (re)install weechat --with-perl --with-python --with-ruby --build-from-source

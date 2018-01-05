@@ -24,6 +24,7 @@ To auto-join a channel on the freenode server when starting weechat.
 /layout store
 /save
 ```
+Credit [💳](https://superuser.com/a/743217/148584)
 
 To get weechat notification center support on macOS the below weechat script helps.
 [weechat-notification-center](https://github.com/sindresorhus/weechat-notification-center)

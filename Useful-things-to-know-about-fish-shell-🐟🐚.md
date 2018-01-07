@@ -36,7 +36,7 @@ To print a list of aliases for the current fish session
 ```fish
 alias
 ```
-To remove an alias
+To remove an alias [💳](https://stackoverflow.com/a/22538401/708807)
 ```fish
 functions -e <name_of_alias>
 ```

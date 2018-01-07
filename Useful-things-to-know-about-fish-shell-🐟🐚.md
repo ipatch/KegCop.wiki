@@ -29,3 +29,18 @@ Example
 set -e PATH[3]
 ```
 Credit [💳](https://github.com/fish-shell/fish-shell/issues/2639#issuecomment-301896209)
+
+---
+
+To print a list of aliases for the current fish session
+```fish
+alias
+```
+To remove an alias
+```fish
+functions -e <name_of_alias>
+```
+Example,
+```fish
+functions -e less
+```

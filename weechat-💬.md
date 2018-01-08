@@ -14,7 +14,7 @@ To toggle the buffer list, ie. the list of channels within weechat.
 >useful for when trying to read a description of a plugin for weechat.
 
 ---
-
+### Save weechat session to disck
 To auto-join a channel on the freenode server when starting weechat.
 ```diff
 - /set irc.server.freenode.autojoin "#channel1,#channel2"

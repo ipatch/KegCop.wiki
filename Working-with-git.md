@@ -11,3 +11,9 @@ will output something similar to,
 ```shell
 git rm --cached config/config/base16-shell
 ```
+---
+To test, and make sure you can properly authenticate with a git server such as github.com or bitbucket.org
+```fish
+ssh -T git@bitbucket.org
+ssh -T git@github.com
+```

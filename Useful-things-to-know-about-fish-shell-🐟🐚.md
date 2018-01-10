@@ -44,3 +44,20 @@ Example,
 ```fish
 functions -e less
 ```
+
+---
+
+To print the description for a custom function
+```fish
+functions --details -v <name_of_custom_function>
+```
+Example
+```fish
+╭─capin at rogue in /opt/Code/dotfiles (master ✔)
+╰─λ functions --details -v toggle_homebrew_python_path                                121 < 14:18:21
+/Users/capin/.config/fish/functions/toggle_homebrew_python_path.fish
+autoloaded
+1
+scope-shadowing
+toggle homebrew python 🐍
+```

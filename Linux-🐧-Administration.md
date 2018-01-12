@@ -6,3 +6,9 @@ Example
 ```fish
 usermod -a -G prettyladies diana
 ```
+
+### PHP Related Info
+To restart the PHP service / process
+```fish
+/etc/init.d/php5-fpm restart
+```

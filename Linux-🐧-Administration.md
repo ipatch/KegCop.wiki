@@ -12,6 +12,13 @@ To restart the PHP service / process
 ```fish
 /etc/init.d/php5-fpm restart
 ```
+To find the the local user on the system associated with the PHP service / process
+> Create a php file with the following snippet
+```php
+<?php
+  phpinfo();
+?>
+```
 
 ### Nginx
 To restart nginx web server
@@ -31,3 +38,6 @@ To show local permissions a particular user has on a system 📦
 ```sql
 show grants for 'database_user'@'localhost';
 ```
+
+### MediaWiki
+> Make sure the proper user ie, the php user associated with the system has write permissions the `images` directory

@@ -24,6 +24,10 @@ To access the MySQL shell as the root user
 mysql -u root -p
 ```
 To list local MySQL databases on the system
-```fish
+```sql
 show databases;
+```
+To show local permissions a particular user has on a system 📦
+```sql
+show grants for 'database_user'@'localhost';
 ```

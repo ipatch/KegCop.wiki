@@ -19,6 +19,7 @@ To find the the local user on the system associated with the PHP service / proce
   phpinfo();
 ?>
 ```
+Then look for a heading of **Environment** in the rendered output from the snippet.
 
 ### Nginx
 To restart nginx web server

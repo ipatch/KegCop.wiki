@@ -98,3 +98,4 @@ To set IRC _realname_ setting
 ```irc
 /set irc.server.freenode.realname “Chris”
 ```
+> When changing the _realname_ setting you will have to disconnect / reconnect to the server for the change to percolate. 

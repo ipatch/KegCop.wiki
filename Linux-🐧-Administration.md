@@ -12,3 +12,9 @@ To restart the PHP service / process
 ```fish
 /etc/init.d/php5-fpm restart
 ```
+
+### Nginx
+To restart nginx web server
+```fish
+service nginx restart
+```

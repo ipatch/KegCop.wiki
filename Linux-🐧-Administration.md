@@ -18,3 +18,8 @@ To restart nginx web server
 ```fish
 service nginx restart
 ```
+### Mysql
+To access the mysql shell as the root user
+```fish
+mysql -u root -p
+```

@@ -92,4 +92,9 @@ One can test by running the following command within weechat
 ```shell
 /script install multiline.pl
 ```
+---
 
+To set IRC _realname_ setting
+```irc
+/set irc.server.freenode.realname “Chris”
+```

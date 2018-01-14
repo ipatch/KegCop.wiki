@@ -99,3 +99,18 @@ To set IRC _realname_ setting
 /set irc.server.freenode.realname “Chris”
 ```
 > When changing the _realname_ setting you will have to disconnect / reconnect to the server for the change to percolate. 
+
+---
+
+To show loaded scripts
+```irc
+/script list
+```
+To unload / remove a script from weechat
+```irc
+/script unload <name_of_script>
+```
+Example
+```
+/script unload shortenurl
+```

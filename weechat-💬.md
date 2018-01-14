@@ -117,5 +117,5 @@ Example
 
 ---
 
-Useful Links 🔗
+### Useful Links 🔗
 [How to make multi line links clickable within weechat](https://weechat.org/blog/post/2014/02/16/Bare-display)

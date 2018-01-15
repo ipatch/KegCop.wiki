@@ -24,3 +24,6 @@ Example
 ```shell
 brew edit weechat.rb
 ```
+---
+Useful Links 🔗
+[How to Create and Maintain a Tap](https://github.com/Homebrew/brew/blob/master/docs/How-to-Create-and-Maintain-a-Tap.md)

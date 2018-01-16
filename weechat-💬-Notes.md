@@ -1,8 +1,8 @@
 # Table of Contents
-1. [Save weechat session to disk](#Save weechat session to disk)
-2. [Weechat installation Notes using linuxbrew](#Weechat installation Notes using linuxbrew)
-3. [Useful Links 🔗](#Useful Links 🔗)
-4. [TODO](#TODO)
+1. [Save weechat session to disk](#save-weechat-session)
+2. [Weechat installation Notes using linuxbrew](#weechat-installation-notes)
+3. [Useful Links 🔗](#useful-links)
+4. [TODO](#todo)
 
 ---
 
@@ -22,7 +22,7 @@ To toggle the buffer list, ie. the list of channels within weechat.
 >useful for when trying to read a description of a plugin for weechat.
 
 ---
-### Save weechat session to disk
+### Save weechat session to disk <a name="save-weechat-session"></a>
 To auto-join a channel on the freenode server when starting weechat.
 ```diff
 - /set irc.server.freenode.autojoin "#channel1,#channel2"
@@ -87,7 +87,7 @@ homebrew issue / question<br />
 https://github.com/Homebrew/homebrew-php/issues/4557
 
 ---
-### Weechat installation Notes using linuxbrew
+### Weechat installation Notes using linuxbrew <a name="weechat-installation-notes"></a>
 * make sure the linuxbrew implementation of `perl` is installed on the system and is properly configured in the `$PATH` ie. the linuxbrew verison `perl` is ahead of the system version of `perl` in the `$PATH`
 > Weechat will compile from source using linuxbrew, however if linuxbrew perl is not installed, Weechat will compile from source however, the `perl` plugin will fail to load when trying to load from weechat. ¯\\_(ツ)_/¯
 * To install weechat from source using linuxbrew run the below command
@@ -125,11 +125,11 @@ Example
 
 ---
 
-### Useful Links 🔗
+### Useful Links 🔗 <a name="useful-links"></a>
 [How to make multi line links clickable within weechat](https://weechat.org/blog/post/2014/02/16/Bare-display)<br />
 [How to find channels on freenode](https://freenode.net/kb/answer/findingchannels)<br />
 
 ---
 
-### TODO
+### TODO <a name="todo"></a>
 - [ ] Review the following [link 🔗](https://zanshin.net/2015/01/10/a-guide-for-setting-up-weechat-and-bitlbee/) for setting up Bitlebee within weechat

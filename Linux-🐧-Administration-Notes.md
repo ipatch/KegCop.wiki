@@ -45,3 +45,6 @@ show grants for 'database_user'@'localhost';
 
 ### SSH Notes
 To properly set permissions of SSH directories / files, see [🙈](https://superuser.com/questions/215504)
+
+### apt-get
+Adding a key signature to apt-get, see [🙈](https://github.com/yarnpkg/yarn/issues/4505)

@@ -65,4 +65,4 @@ toggle homebrew python 🐍
 ---
 
 ### Useful Links 🔗
-  * [Useful nuggets about fish shell](https://wiki.archlinux.org/index.php/Fish)
+  * [Useful nuggets about fish shell from the Arch 🏹 wiki](https://wiki.archlinux.org/index.php/Fish)

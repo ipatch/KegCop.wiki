@@ -120,3 +120,6 @@ Example
 ### Useful Links 🔗
 [How to make multi line links clickable within weechat](https://weechat.org/blog/post/2014/02/16/Bare-display)<br />
 [How to find channels on freenode](https://freenode.net/kb/answer/findingchannels)<br />
+---
+### TODO
+- [ ] Review the following [link 🔗](https://zanshin.net/2015/01/10/a-guide-for-setting-up-weechat-and-bitlbee/) for setting up Bitlebee within weechat

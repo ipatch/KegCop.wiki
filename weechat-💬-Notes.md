@@ -118,4 +118,5 @@ Example
 ---
 
 ### Useful Links 🔗
-[How to make multi line links clickable within weechat](https://weechat.org/blog/post/2014/02/16/Bare-display)
+[How to make multi line links clickable within weechat](https://weechat.org/blog/post/2014/02/16/Bare-display)<br />
+[How to find channels on freenode](https://freenode.net/kb/answer/findingchannels)<br />

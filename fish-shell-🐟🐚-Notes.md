@@ -61,3 +61,8 @@ autoloaded
 scope-shadowing
 toggle homebrew python 🐍
 ```
+
+---
+
+Useful Links 🔗
+[Useful nuggets about fish shell](https://wiki.archlinux.org/index.php/Fish)

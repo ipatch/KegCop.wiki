@@ -1,3 +1,11 @@
+# Table of Contents
+1. [Save weechat session to disk](#Save weechat session to disk)
+2. [Weechat installation Notes using linuxbrew](#Weechat installation Notes using linuxbrew)
+3. [Useful Links 🔗](#Useful Links 🔗)
+4. [TODO](#TODO)
+
+---
+
 TL;DR
 
 weechat python support does not require PHP at all, explicitly turned off support for PHP in local fork of weechat.
@@ -14,7 +22,7 @@ To toggle the buffer list, ie. the list of channels within weechat.
 >useful for when trying to read a description of a plugin for weechat.
 
 ---
-### Save weechat session to disck
+### Save weechat session to disk
 To auto-join a channel on the freenode server when starting weechat.
 ```diff
 - /set irc.server.freenode.autojoin "#channel1,#channel2"

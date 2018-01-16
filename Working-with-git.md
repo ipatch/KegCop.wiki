@@ -17,3 +17,12 @@ To test, and make sure you can properly authenticate with a git server such as g
 ssh -T git@bitbucket.org
 ssh -T git@github.com
 ```
+---
+To set the `origin` URL for a git repo
+```fish
+git remote set-url origin git@github.com:<user_name>/<repo_name>.git
+```
+Example
+```fish
+git remote set-url origin git@github.com:ipatch/neomutt.git
+```

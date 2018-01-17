@@ -27,5 +27,10 @@ Example
 git remote set-url origin git@github.com:ipatch/neomutt.git
 ```
 ---
+### .gitignore
+#### macOS
+To avoid pushing the infamous 🙈 `.DS_Store` files on macOS add the below line to your `.gitignore`, [💳](https://stackoverflow.com/a/26454988/708807)
+> **/.DS_Store
+---
 ### Useful Links 🔗
 [Changing a remote's URL in a git repo](https://help.github.com/articles/changing-a-remote-s-url/)

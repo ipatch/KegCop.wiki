@@ -81,3 +81,103 @@ git branch -d new-feature
 git add .
 git stash
 ```
+
+### Navigate git command pager output with unix less commands
+`git log` will show a history of all the commits to a remote repo
+
+### View commit history with `git log`
+`git log` can take arguments like the below command
+```fish
+git log {arguments}
+```
+
+### Format commit history with `git log` arguments
+some sample `git log` arguments are listed below
+```fish
+git log --oneline
+git log --decorate
+git log --graph
+git log -p
+git log --stat
+```
+a useful example of combining arguments is listed below
+```fish
+git log --oneline --graph
+```
+### Filter commit history with git log arguments
+to see the three most recent commits run the below command
+```fish
+git log -3
+```
+below are various `git log` commands with arguments
+```fish
+git log --after=”yesterday”
+git log --author=”ipatch”
+git log --no-merges
+```
+Compare file changes with `git diff`
+```fish
+git diff --stat
+git diff --cached
+```
+### Show who changed a last line with `git blame`
+to see who modified a file last run the below command
+```fish
+git blame someFile.rb
+```
+### Use semantic versioning with `git tag`
+to see a list of tags in a repo run the below command
+```fish
+git tag
+```
+to create a tag for a repo, run the given example below
+```fish
+git tag v1.0.0
+```
+to push the local tags to a remote repo, run the following
+```fish
+git push --tags
+```
+### Clean up commits with `git rebase`
+to grab the latest version of the remote code, use following
+```fish
+git fetch
+```
+to rebase a branch interactively run the below command
+```fish
+git rebase -i origin/master
+```
+### Diagnose which commit broke something with `git bisect`
+`git bisect` allows you to track down a problem in code on a commit to commit basis.
+to start a bisecting state run the below command
+```fish
+git bisect start
+```
+to label a commit good / bad run the following command
+```fish
+git bisect bad
+git bisect good
+```
+### Run scripts on git events with git hooks
+a test suite such as Rspec can run all its test before a `git commit` is made
+> Example - create the following file in .git/hooks/pre-commit
+### Configure global settings with git config
+the below command will write to the global `.gitconfig` in the user’s home dir
+```fish
+git config --global
+```
+to set the editor for git run the below command
+```fish
+git config --global core.editor vim
+```
+aliases can be created using something similar to the below command
+```fish
+git config --global alias.graph ‘log --graph --oneline’
+```
+Remove unnecessary tracking git tracking with .gitignore files
+to remove a tracked file from a git repo
+```fish
+git rm --cached
+```
+to remove ALL `.DS_Store` files from a git repo add the below line to `.gitignore`
+> **/.DS_Store

@@ -185,7 +185,7 @@ to remove ALL `.DS_Store` files from a git repo add the below line to `.gitignor
 These notes wouldn't be possible if the below course wasn't created.<br />
 [git for everyday professional use](https://egghead.io/courses/practical-git-for-everyday-professional-use)<br />
 
-...and @kyleknoche I hope you find these notes useful.
+...and [@kyleknoche](https://github.com/kyleknoche) I hope you find these notes useful.
 
 cheers 🍻<br />
 Chris<br />

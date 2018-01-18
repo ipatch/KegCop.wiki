@@ -48,3 +48,7 @@ To properly set permissions of SSH directories / files, see [🙈](https://super
 
 ### apt-get
 Adding a key signature to apt-get, see [🙈](https://github.com/yarnpkg/yarn/issues/4505)
+
+### Working with ld
+To print the ld search path, see [🙈](https://stackoverflow.com/questions/9922949/)
+

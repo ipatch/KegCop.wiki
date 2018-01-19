@@ -24,6 +24,11 @@ Example
 ```shell
 brew edit weechat.rb
 ```
+To list all installed packages with homebrew 🍻
+```fish
+brew list
+brew cask list
+```
 ---
 ### Useful Links 🔗
 [How to Create and Maintain a Tap](https://github.com/Homebrew/brew/blob/master/docs/How-to-Create-and-Maintain-a-Tap.md)<br />

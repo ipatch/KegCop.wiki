@@ -29,7 +29,7 @@ To list all installed packages with homebrew 🍻
 brew list
 brew cask list
 ```
-To get the SHA 256 has of a file
+To get the SHA 256 hash of a file
 ```fish
 shasum -a 256 <name_of_file> | awk '{printf $1}' | pbcopy
 ```

@@ -29,6 +29,10 @@ To list all installed packages with homebrew 🍻
 brew list
 brew cask list
 ```
+To get the SHA 256 has of a file
+```fish
+shasum -a 256 <name_of_file> | awk '{printf $1}' | pbcopy
+```
 ---
 ### Useful Links 🔗
 [How to Create and Maintain a Tap](https://github.com/Homebrew/brew/blob/master/docs/How-to-Create-and-Maintain-a-Tap.md)<br />

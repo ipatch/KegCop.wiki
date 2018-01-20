@@ -8,3 +8,5 @@ which rails
 ```
 should output,
 > /$HOME/$USER/.asdf/shims/rails
+
+To fix nodejs with the current release `0.4.1` of `asdf` delete `node` and `npm` located in `$HOME/.asdf/shims` see [🙈](https://github.com/asdf-vm/asdf/issues/239#issuecomment-339296677)

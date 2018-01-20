@@ -10,6 +10,11 @@ To print globally installed packages
 ```fish
 yarn global list
 ```
+To install a package globally for the $USER
+```fish
+yarn global add create-react-app --prefix /usr/local
+```
+> The above command will install `create-react-app` into `/usr/local`
 
 ## Useful Links
   * [Upgrading a yarn package](https://yarnpkg.com/lang/en/docs/cli/upgrade/)

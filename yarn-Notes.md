@@ -14,7 +14,7 @@ To install a package globally for the $USER
 ```fish
 yarn global add create-react-app --prefix /usr/local
 ```
-> The above command will install `create-react-app` into `/usr/local`
+> The above command will install `create-react-app` into `/usr/local`<br />
 To add a package as a development dependency, see [🙈](https://yarnpkg.com/lang/en/docs/cli/add/)
 ```fish
 yarn add <package> [-D/--dev]

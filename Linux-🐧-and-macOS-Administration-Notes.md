@@ -1,3 +1,17 @@
+## macOS
+To list all users on a macOS 📦
+```fish
+dscl . list /users
+```
+To list all groups on a macOS 📦
+```fish
+dscl . list /groups
+```
+To add a user to a group, ie,
+```fish
+sudo dseditgroup -o edit -a ipatch -t user wheel
+```
+---
 To add an existing Linux system user to a existing group
 ```fish
 usermod -a -G <name_of_group> <name_of_user>

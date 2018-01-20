@@ -6,6 +6,10 @@ To print the global bin directory where yarn installs packages
 ```fish
 yarn global dir
 ```
+To print globally installed packages
+```fish
+yarn global list
+```
 
 ## Useful Links
   * [Upgrading a yarn package](https://yarnpkg.com/lang/en/docs/cli/upgrade/)

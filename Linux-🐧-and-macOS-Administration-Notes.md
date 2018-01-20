@@ -11,7 +11,7 @@ To add a user to a group, ie,
 ```fish
 sudo dseditgroup -o edit -a ipatch -t user wheel
 ```
----
+## Linux
 To add an existing Linux system user to a existing group
 ```fish
 usermod -a -G <name_of_group> <name_of_user>

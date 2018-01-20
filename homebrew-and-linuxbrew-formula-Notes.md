@@ -1,6 +1,3 @@
-To fix nodejs with the current release `0.4.1` of `asdf` delete `node` and `npm` located in `$HOME/.asdf/shims` see [🙈](https://github.com/asdf-vm/asdf/issues/239#issuecomment-339296677)
-https://github.com/asdf-vm/asdf/issues/239#issuecomment-339296677
-
 Homebrew 🍻 formula are stored in the following location on macOS (10.12.6)
 ```shell
 /usr/local/Homebrew/Library/Taps/homebrew/homebrew-core/Formula/

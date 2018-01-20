@@ -15,6 +15,10 @@ To install a package globally for the $USER
 yarn global add create-react-app --prefix /usr/local
 ```
 > The above command will install `create-react-app` into `/usr/local`
+To add a package as a development dependency, see [🙈](https://yarnpkg.com/lang/en/docs/cli/add/)
+```fish
+yarn add <package> [-D/--dev]
+```
 
 ## Useful Links
   * [Upgrading a yarn package](https://yarnpkg.com/lang/en/docs/cli/upgrade/)

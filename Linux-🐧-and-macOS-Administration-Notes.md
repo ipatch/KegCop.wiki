@@ -77,12 +77,13 @@ To install libpam-systemd
 ```fish
 apt-get install libpam-systemd
 ```
+> See, [🙈](https://unix.stackexchange.com/a/120086/33002) for more details
+
 To list all enabled services from systemctl
 ```fish
 systemctl list-unit-files | grep enabled
 ```
 
-See, [🙈](https://unix.stackexchange.com/a/120086/33002) for more details
 
 ### Working with ld
 To print the ld search path, see [🙈](https://stackoverflow.com/questions/9922949/)

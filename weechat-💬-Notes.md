@@ -124,6 +124,16 @@ Example
 ```
 
 ---
+## Useful keybindings / macros
+To toggle the nick list in weechat with a sane key binding
+```irc
+/key bind meta-n /bar toggle nicklist
+```
+To toggle the buffer list in weechat with a sane key binding
+```irc
+/key bind meta-b /bar toggle buflist
+```
+> The meta key is the <kbd>option</kbd> / <kbd>alt</kbd>
 
 ### Useful Links 🔗 <a name="useful-links"></a>
 [How to make multi line links clickable within weechat](https://weechat.org/blog/post/2014/02/16/Bare-display)<br />

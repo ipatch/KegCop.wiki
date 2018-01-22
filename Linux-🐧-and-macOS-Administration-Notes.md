@@ -71,6 +71,10 @@ the rerun the below command.
 ```fish
 apt-get update
 ```
+To see what packages can be upgraded
+```fish
+apt-get upgrade --dry-run
+```
 
 ## systemd
 To install libpam-systemd

@@ -51,7 +51,7 @@ aplay -l
 > PulseAudio - is user level sound mixing
 
 To print the state of the sound system
-``fish
+```fish
 aplay -l
 ```
 To print the state of the sound system

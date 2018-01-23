@@ -77,7 +77,7 @@ To print the version of Python 🐍 that GDB using
 ```gdb
 python import sys;print sys.version
 ```
-> The above command must be run within the `**(gdb)**` prompt
+> The above command must be run within the **(gdb)** prompt
 
  
 

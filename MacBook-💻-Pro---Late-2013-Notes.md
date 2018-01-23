@@ -9,9 +9,9 @@
 > a kernel module can be removed from a running kernel with `rmmod`
 
 #### The three types of modules
-  1 **char module** - is a device that can be accessed like a file, stream of bytes.
-  2 **block module** - block drivers have a completely different interface than char drivers.
-  3 **network module**
+  1. **char module** - is a device that can be accessed like a file, stream of bytes.
+  2. **block module** - block drivers have a completely different interface than char drivers.
+  3. **network module**
 
 > **char module** - synchronous
 > **block device** - asynchronous

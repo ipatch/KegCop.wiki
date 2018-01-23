@@ -1,7 +1,5 @@
 ## My daily [🚗er](https://everymac.com/systems/apple/macbook_pro/specs/macbook-pro-core-i7-2.3-15-iris-only-late-2013-retina-display-specs.html)
 
-
-
 ## Linux
 
 ### Working with the kernel
@@ -13,7 +11,7 @@
   2. **block module** - block drivers have a completely different interface than char drivers.
   3. **network module**
 
-> **char module** - synchronous
+> **char module** - synchronous<br />
 > **block device** - asynchronous
 
 > `/proc/iomem` should show what area of memory a device is occupying

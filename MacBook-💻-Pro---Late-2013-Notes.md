@@ -17,7 +17,7 @@
 > `/proc/iomem` should show what area of memory a device is occupying
 
 ### Working with processes
-In UNIX / Linux a process is created using `_**fork()**_` and is composed of
+In UNIX / Linux a process is created using _**fork()**_ and is composed of
   * address space
   * one thread upon creation 
   * a process contains one thread

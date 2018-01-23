@@ -1,4 +1,101 @@
+## My daily [🚗er](https://everymac.com/systems/apple/macbook_pro/specs/macbook-pro-core-i7-2.3-15-iris-only-late-2013-retina-display-specs.html)
+
+
+
 ## Linux
+
+### Working with the kernel
+> a kernel module can be inserted into a running kernel with `insmod`
+> a kernel module can be removed from a running kernel with `rmmod`
+
+#### The three types of modules
+  1 **char module** - is a device that can be accessed like a file, stream of bytes.
+  2 **block module** - block drivers have a completely different interface than char drivers.
+  3 **network module**
+
+> **char module** - synchronous
+> **block device** - asynchronous
+
+> `/proc/iomem` should show what area of memory a device is occupying
+
+### Working with processes
+In UNIX / Linux a process is created using `_**fork()**_` and is composed of
+  * address space
+  * one thread upon creation 
+  * a process contains one thread
+
+
+### Troubleshooting Audio
+> ALSA replaced OSS as the audio engine in Linux
+To get the current version of ASLA
+```fish
+cat /proc/asound/version
+```
+To print the installed sound devices / cards on the system
+```fish
+cat /proc/asound/cards
+```
+To reload pulseaudio / ALSA sound server
+```fish
+pulseaudio -k; alsa force-reload
+```
+> `sudo` may be required for `alsa force-reload`
+
+To reconfigure a PulseAudio sound server during runtime
+see 🙈, `pacmd`
+
+To show a list of available sound cards
+```fish
+aplay -l
+```
+
+> ALSA - is kernel sound mixing
+> PulseAudio - is user level sound mixing
+
+To print the state of the sound system
+``fish
+aplay -l
+```
+To print the state of the sound system
+```fish
+pactl list
+```
+
+How to fix the distorted audio / sound playback?
+> enable the following flag when launching qemu
+```fish
+--audio-drv-list=alsa
+```
+
+## Working with QEMU and GDB
+To start qemu with gdb
+```
+qemu [-s/-gdb]
+```
+> Open GDB in a different $TERM / $SHELL and make sure the appropriate architecture is set
+see [🙈](https://stackoverflow.com/questions/4896316) for more info
+
+To print the version of Python 🐍 that GDB using
+```gdb
+python import sys;print sys.version
+```
+> The above command must be run within the `**(gdb)**` prompt
+
+ 
+
+
+### X11
+Where is `xorg.conf` on an Arch Linux system?
+> /etc/X11/xorg.conf
+
+### Running macOS on KVM
+#### Useful Links 🔗
+  * [https://blog.ostanin.org/2014/02/11/playing-with-mac-os-x-on-kvm/](https://blog.ostanin.org/2014/02/11/playing-with-mac-os-x-on-kvm/)
+
 ### Useful Links 🔗
   * [Arch wiki covering MacBook 11,x](https://wiki.archlinux.org/index.php/MacBookPro11,x)
   * [GitHub wiki for broadcom webcam driver](https://github.com/patjak/bcwc_pcie/wiki)
+
+## TODO
+ - [ ] check to see if the below statement is still valid.
+> note each user space process is still limited to a 3GB of memory

@@ -47,7 +47,7 @@ To show a list of available sound cards
 aplay -l
 ```
 
-> ALSA - is kernel sound mixing
+> ALSA - is kernel sound mixing<br />
 > PulseAudio - is user level sound mixing
 
 To print the state of the sound system

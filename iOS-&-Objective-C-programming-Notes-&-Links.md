@@ -54,6 +54,17 @@ public class Hello {
 * Java: someObject.doSomething();
 * Objective-C: [someObject doSomething];
 
+## Methods and messages
+To call a method in Objective-C
+```objc
+[myObject someMethod];
+```
+To pass arguments
+```objc
+[myObject someMethod:arg];
+```
+
+
 ## Xcode keyboard shortcuts
 * To switch between the .h / .m files or counterparts of a class using Xcode<br />
 <kbd>ctrl</kbd>+<kbd>⌘</kbd>+<kbd>↑</kbd>

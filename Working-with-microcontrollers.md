@@ -13,6 +13,8 @@ $HOME/$USER/Documents/Arduino
 ### Definitions
 * Logic level - is a set voltages at which a device communicates.  A common logic level is 5V, and newer logic levels work at 3.3V and 1.8V
 
+![digital resolution](lib/digital-resolution.svg)
+
 #### Analog to Digital Converters
 
 

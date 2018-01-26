@@ -2,6 +2,8 @@
 * [forum thread about iPhone charging](https://forum.arduino.cc/index.php/topic,55246.0.html)
 * [Control an Arduino with an iPhone](http://www.instructables.com/id/Control-anything-with-your-smartphone-and-a-Arduin/)
 * [Arduino - AC adapter](https://playground.arduino.cc/Learning/WhatAdapter)
+  * Specs
+    * 9 - 12 VDC, 500mA - 1A, 2.1mm
 
 ## General Notes
 * Arduino source files / programs are referred to as sketches

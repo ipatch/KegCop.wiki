@@ -12,3 +12,6 @@ https://www.youtube.com/watch?v=1a6hxUb3zfU<br />
   * 12VDC and and it uses ~ 1A
 * [Kegboard shield](https://oshpark.com/shared_projects/0jp07k0y)
 * [Kegboard coaster](https://oshpark.com/shared_projects/pQYAw4Fq)
+
+## Working with USB
+* A USB port provides ~ 5V _Volts_ and 500 mA milliAmps to a port, regardless of whether the port is USB 1.1 or USB 2.0

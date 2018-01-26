@@ -9,5 +9,6 @@ https://www.youtube.com/watch?v=1a6hxUb3zfU<br />
 * [SF800](http://www.swissflow.com/sf800.html)
 * McMaster-Carr. P/N 7876K14
   * [solenoid cut off valve](https://www.mcmaster.com/#7876k28/)
+  * 12VDC and and it uses ~ 1A
 * [Kegboard shield](https://oshpark.com/shared_projects/0jp07k0y)
 * [Kegboard coaster](https://oshpark.com/shared_projects/pQYAw4Fq)

@@ -12,12 +12,16 @@ $HOME/$USER/Documents/Arduino
 
 ### Definitions
 * Logic level - is a set voltages at which a device communicates.  A common logic level is 5V, and newer logic levels work at 3.3V and 1.8V
+* PWM _Pulse Width Modulation_ - is used for Digital to Analog signal
+  * PWM - Examples
+    * the brightness of an LED
+    * to vary the speed of the fan
 
 #### Understanding digital resolution of an analog signal
 ![digital resolution](https://raw.githubusercontent.com/wiki/ipatch/KegCop/lib/digital-resolution.svg?sanitize=true)
 
 #### Analog to Digital Converters
-
-
-
 * [YouTube - Analog & Digital Signals](https://www.youtube.com/watch?v=Z3rsO912e3I)
+
+## LED's
+* LED’s are _directional_ the shorter pin goes to GND.

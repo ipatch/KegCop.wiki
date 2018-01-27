@@ -65,6 +65,18 @@ To pass arguments
 [myObject someMethod:arg];
 ```
 
+## Managing the build version of iOS app
+Useful commands with working the build version of an app
+```fish
+agvtool
+agvtool what-version
+agvtool bump -all
+```
+To change the marketing version
+```fish
+agvtool new marketing-version <0.4.2>
+```
+
 
 ## Xcode keyboard shortcuts
 * To switch between the .h / .m files or counterparts of a class using Xcode<br />

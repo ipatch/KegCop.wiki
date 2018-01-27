@@ -1,6 +1,12 @@
 ## Arduino
 * [forum thread about iPhone charging](https://forum.arduino.cc/index.php/topic,55246.0.html)
 * [Control an Arduino with an iPhone](http://www.instructables.com/id/Control-anything-with-your-smartphone-and-a-Arduin/)
+* [Arduino - AC adapter](https://playground.arduino.cc/Learning/WhatAdapter)
+  * Specs
+    * 9 - 12 VDC, 500mA - 1A, 2.1mm, center positive
+
+### Arduino Notes
+* The total current _amperage_ than can be drawn from an Arduino is 200mA, and it is best not to have more than 20mA going across each pin to power a device.  [see 🙈](http://forum.arduino.cc/index.php/topic,18769.0.html)
 
 ## General Notes
 * Arduino source files / programs are referred to as sketches

@@ -7,6 +7,11 @@ https://www.youtube.com/watch?v=1a6hxUb3zfU<br />
 # Hardware
 * [Bluno](http://www.dfrobot.com/index.php?route=product/product&search=BLUNO&description=true&product_id=1044)
 * [SF800](http://www.swissflow.com/sf800.html)
-* solenoid cut off valve (working on getting a link)
+* McMaster-Carr. P/N 7876K14
+  * [solenoid cut off valve](https://www.mcmaster.com/#7876k28/)
+  * 12VDC and and it uses ~ 1A
 * [Kegboard shield](https://oshpark.com/shared_projects/0jp07k0y)
 * [Kegboard coaster](https://oshpark.com/shared_projects/pQYAw4Fq)
+
+## Working with USB
+* A USB port provides ~ 5V _Volts_ and 500 mA milliAmps to a port, regardless of whether the port is USB 1.1 or USB 2.0

@@ -6,6 +6,7 @@
 * Protocol - is a set methods an object agrees to implement.
 
 ## Fun Facts
+* Objective-C is a dynamically linked language.
 * There are over 3000 methods and more than 200 classes available in iOS.
 * XIB is pronounced _zib_
 * NSObject - the root class of the entire class hierarchy

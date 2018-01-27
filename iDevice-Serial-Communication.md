@@ -43,6 +43,37 @@ void loop() {
 ## Soldering - Dock Connector
 > ⚠️  I'd recommend having a _3rd hand_, _sheet of paper_, and _masking tape_.
 <!-- insert image -->
+<details>
+<summary>📸 iphone dock connector soldering</summary>
+<img src="https://raw.githubusercontent.com/wiki/ipatch/KegCop/lib/docker-connecter-soldering-01.png" width="640" alt="iphone dock connector soldering">
+</details>
+
+## Testing serial receive _RX_ communication on an iPhone
+1. jailbreak iDevice
+2. install cydia
+3. search for minicom within cydia
+4. install minicom
+5. launch the minicom with the `root` user
+6. set serial port to `/dev/tty.iap`
+7. change baud rate to 9600
+8. turn off hardware / software flow control
+
+### Procedure
+1) hook serial TX on Arduino to pin 13 on iPhone
+2) hook serial RX on Arduino to pin 12 on iPhone
+3) installed a 1K resistor between the Arduino serial TX and pin 13 on iPhone
+4) run the command `cat /dev/tty.iap 9600` to output the message the Arduino is sending on the iPhone screen.
+
+## Notes
+* jailbroken apps are installed in the following directory
+```fish
+/private/var/stash/
+```
+* app store apps are installed in the following directory
+```fish
+/private/var/mobile/Applications/
+```
 
 
+>⚠️ Both the serial RX and TX need to be hooked up on an iPhone in order to receive serial messages on an iPhone.
 

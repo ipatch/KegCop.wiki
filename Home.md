@@ -15,3 +15,8 @@ https://www.youtube.com/watch?v=1a6hxUb3zfU<br />
 
 ## Working with USB
 * A USB port provides ~ 5V _Volts_ and 500 mA milliAmps to a port, regardless of whether the port is USB 1.1 or USB 2.0
+
+## Useful Links
+### Bluno
+* [Official Bluno site](https://www.dfrobot.com/product-1044.html#.Ur0Tj_Yu5US)
+* [Official Bluno wiki](https://www.dfrobot.com/wiki/index.php/Bluno_SKU:DFR0267#Get_start_with_the_BLUNO)

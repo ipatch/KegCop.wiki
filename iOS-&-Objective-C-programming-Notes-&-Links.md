@@ -15,6 +15,7 @@
 ## Useful Links
 * [StackOverflow - multiple views contained within XIB](https://stackoverflow.com/q/765521/708807)
 * [objectivec2swift.com - convert objc to swift](https://objectivec2swift.com/#/converter/)
+* [YouTube - Creating a Cydia repository](https://www.youtube.com/watch?v=9eHKvCqBDBQ)
 
 ## Code Examples
 

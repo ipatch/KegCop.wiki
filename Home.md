@@ -1,4 +1,7 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
+=======
+>>>>>>> refs/remotes/origin/master
 # News<br />
 26OCT14 The current build of KegCop appears to be working with the latest iOS 8.x.
 # How it works<br />
@@ -24,6 +27,7 @@ https://www.youtube.com/watch?v=1a6hxUb3zfU<br />
 ### Bluno
 * [Official Bluno site](https://www.dfrobot.com/product-1044.html#.Ur0Tj_Yu5US)
 * [Official Bluno wiki](https://www.dfrobot.com/wiki/index.php/Bluno_SKU:DFR0267#Get_start_with_the_BLUNO)
+<<<<<<< HEAD
 =======
 =======
 >>>>>>> 913fbcfd074a91fdea914ad7d00377ffb8614e3b
@@ -37,3 +41,5 @@ For information pertaining to Elixir, phx, & friends 👫
 
 For information pertaining to Apple AirPort devices
 * [GitHub - theairportwiki](https://github.com/ipatch/theairportwiki/wiki)
+=======
+>>>>>>> refs/remotes/origin/master

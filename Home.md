@@ -1,6 +1,7 @@
-# News<br />
+# News
+
 26OCT14 The current build of KegCop appears to be working with the latest iOS 8.x.
-# How it works<br />
+# How it works
 An iPod Touch 5G communicates with a BLuno microcontroller via Bluetooth 4.0 Low Energy, which interfaces with a flowmeter and a solenoid cut off valve.<br />
 [![Wilson demos KegCop](http://img.youtube.com/vi/1a6hxUb3zfU/0.jpg)](http://www.youtube.com/watch?v=1a6hxUb3zfU)<br />
 https://www.youtube.com/watch?v=1a6hxUb3zfU<br />

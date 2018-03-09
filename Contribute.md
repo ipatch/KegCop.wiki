@@ -11,7 +11,7 @@ git clone --depth=14 <urlOfForkedRepo>
 ```
 3. After cloning the project to your local disk then, install cocoapods.<br />
 ```
-sudo gem install cocoapods
+gem install cocoapods
 ```
 
 4. After installing cocoapods run the following commands in the root of the project.<br />

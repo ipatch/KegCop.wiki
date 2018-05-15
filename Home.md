@@ -40,6 +40,16 @@ An iPod Touch 5G communicates with a BLuno microcontroller via Bluetooth 4.0 Low
 
 Presently the current iOS device I have running KegCop is an **iPod Touch 5G A1421**
 
+##### iOS device **troubleshooting**
+
+If iOS device is stuck at Apple logo, more than likely the device will need to be restored from DFU mode.
+
+Some useful tools for getting an iOS device into DFU mode
+- [dr.fone](https://drfone.wondershare.com/ios-system-recovery.html)
+- [reiboot](https://www.any-data-recovery.com/)
+
+> Both of the above mentioned apps will not restore an iOS device unless purchased, but are still useful for getting the device into DFU mode.
+
 
 - [Bluno](http://www.dfrobot.com/index.php?route=product/product&search=BLUNO&description=true&product_id=1044)
 - [SF800](http://www.swissflow.com/sf800.html)

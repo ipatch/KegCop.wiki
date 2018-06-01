@@ -9,7 +9,7 @@
 - [Working with USB](#working-with-usb)
 - [Useful Links](#useful-links)
   - [Commercial Solutions](#useful-links-commercial-solutions)
-  - [Friends of kegCop](#friends-of-kegcop)
+  - [Friends of KegCop](#friends-of-kegcop)
   - [Survey](#useful-links-survey)
   - [Gallery](#useful-links-gallery)
   - [Bluno](#useful-links-bluno)
@@ -19,7 +19,9 @@
 
 ## News
 
-26OCT14 The current build of KegCop appears to be working with the latest iOS 8.x.
+- KegCop still works on iOS 9.3.5 when run on an [iPod Touch 5G](https://en.wikipedia.org/wiki/IPod_Touch_\(5th_generation\))
+- 1JUN18 The Bluetooth features of KegCop are causing the app to crash on iOS 10.3.x.
+- 26OCT14 The current build of KegCop appears to be working with the latest iOS 8.x.
 
 <a href="how-it-works"></a>
 

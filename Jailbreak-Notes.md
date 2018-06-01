@@ -26,7 +26,7 @@ git submodule update
 
 ## Updae a Cydia Repo with a new build
 
-> Below is a shell script I cobbled together when putting together build for a Cydia repo. The raw file can be found [here]()
+> Below is a shell script I cobbled together when putting together build for a Cydia repo. The raw file can be found [here](https://raw.githubusercontent.com/wiki/ipatch/kegcop/lib/repoupdate.sh)
 
 ```bash
 #!/bin/bash

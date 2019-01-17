@@ -3,18 +3,19 @@
 - [Useful Links](#useful-links)
 - [Building `ldid` from source](#building-ldid-from-source)
 
-<a href="useful-links"></a>
+<a id="useful-links"></a>
 
 ## Useful Links
 
 - [Great 👌 write up about the lightning connector](http://ramtin-amin.fr/#tristar)
 
-<a href="building-ldid-from-source"></a>
+<a id="building-ldid-from-source"></a>
 
 ## Building ldid from source
 
 To build `ldid` from source
-```bash
+
+```sh
 git clone git://git.saurik.com/ldid.git
 cd ldid
 git submodule init
@@ -22,13 +23,13 @@ git submodule update
 ./make.sh
 ```
 
-<a href="update-cydia-repo"></a>
+<a id="update-cydia-repo"></a>
 
 ## Updae a Cydia Repo with a new build
 
 > Below is a shell script I cobbled together when putting together build for a Cydia repo. The raw file can be found [here](https://raw.githubusercontent.com/wiki/ipatch/kegcop/lib/repoupdate.sh)
 
-```bash
+```sh
 #!/bin/bash
 #
 # Author: Chris Jones <chris.r.jones.1983@gmail.com>

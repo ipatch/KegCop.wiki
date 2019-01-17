@@ -1,6 +1,7 @@
-<a href="contents"></a>
+<a id="contents"></a>
 
 ## Contents
+
 - [News](#news)
 - [How it Works](#how-it-works)
   - [Hardware](#hardware)
@@ -15,27 +16,29 @@
   - [Bluno](#useful-links-bluno)
 - [TODOs](#todos)
 
-<a href="news"></a>
+<a id="news"></a>
 
 ## News
+
 - KegCop still works on iOS 9.3.5 when run on an [iPod Touch 5G](https://en.wikipedia.org/wiki/IPod_Touch_\(5th_generation\))
 - 1JUN18 The Bluetooth features of KegCop are causing the app to crash on iOS 10.3.x.
 - 26OCT14 The current build of KegCop appears to be working with the latest iOS 8.x.
 
-<a href="how-it-works"></a>
+<a id="how-it-works"></a>
 
 ## How it works
+
 An iPod Touch 5G communicates with a BLuno microcontroller via Bluetooth 4.0 Low Energy, which interfaces with a flowmeter and a solenoid cut off valve.<br />
 [![Wilson demos KegCop](http://img.youtube.com/vi/1a6hxUb3zfU/0.jpg)](http://www.youtube.com/watch?v=1a6hxUb3zfU)
 
 - KegCop demo video 👆
 - [YouTube - KegCop _How it works_](https://www.youtube.com/watch?v=tNWhGGUwZjg)
 
-<a href="hardware"></a>
+<a id="hardware"></a>
 
 ### Hardware
 
-<a href="hardware-ios-device"></a>
+<a id="hardware-ios-device"></a>
 
 #### iOS device
 
@@ -46,11 +49,11 @@ Presently the current iOS device I have running KegCop is an **iPod Touch 5G A14
 If iOS device is stuck at Apple logo, more than likely the device will need to be restored from DFU mode.
 
 Some useful tools for getting an iOS device into DFU mode
+
 - [dr.fone](https://drfone.wondershare.com/ios-system-recovery.html)
 - [reiboot](https://www.any-data-recovery.com/)
 
 > Both of the above mentioned apps will not restore an iOS device unless purchased, but are still useful for getting the device into DFU mode.
-
 
 - [Bluno](http://www.dfrobot.com/index.php?route=product/product&search=BLUNO&description=true&product_id=1044)
 - [SF800](http://www.swissflow.com/sf800.html)
@@ -58,9 +61,10 @@ Some useful tools for getting an iOS device into DFU mode
 - [Kegboard DIY Assembly Guide](https://www.kegbot.org/docs/kegboard-assembly/)
 - [Kegboard Shield OSH Park](https://oshpark.com/shared_projects/0jp07k0y)
 
-<a href="fittings-for-wiring-a-flow-meter"></a>
+<a id="fittings-for-wiring-a-flow-meter"></a>
 
 #### Fittings for wiring a flow meter
+
 - [John Guest Male Connector BSPT - 3/8 x 1/4 BSPT](https://www.freshwatersystems.com/p-2341-john-guest-male-connector-bspt-38-x-14-bspt.aspx)
 - [John Guest Female Adapter NPTF - 3/8 x 1/4 NPTF](https://www.freshwatersystems.com/p-2508-john-guest-female-adapter-nptf-38-x-14-nptf.aspx)
 - McMaster-Carr. P/N 7876K14
@@ -69,49 +73,55 @@ Some useful tools for getting an iOS device into DFU mode
 - [Kegboard shield](https://oshpark.com/shared_projects/0jp07k0y)
 - [Kegboard coaster](https://oshpark.com/shared_projects/pQYAw4Fq)
 
-<a href="working-with-usb"></a>
+<a id="working-with-usb"></a>
 
 ## Working with USB
+
 - A USB port provides ~ 5V _Volts_ and 500 mA milliAmps to a port, regardless of whether the port is USB 1.1 or USB 2.0
 
-<a href="useful-links"></a>
+<a id="useful-links"></a>
 
 ## Useful Links
+
 - [**paletton.com**](http://paletton.com/#uid=11q0u0klIw0bVNVO5rIqhtBKqcz)
 
-<a href="commercial-solutions"></a>
+<a id="commercial-solutions"></a>
 
 ### Commercial Solutions
+
 - [pourtab](https://www.tabology.com/self-serve-systems/pourtab)
 
-<a href="useful-links-friends-of-kegcop"></a>
+<a id="useful-links-friends-of-kegcop"></a>
 
 ### Friends of KegCop
+
 - [brewskey.com/](https://brewskey.com/)
 - [GitHub - kegcopr](https://github.com/ipatch/kegcopr)
 - [GitHub - RaspberryPints](https://github.com/RaspberryPints/RaspberryPints)
 
-<a href="useful-links-survey"></a>
+<a id="useful-links-survey"></a>
 
 ### Survey
+
 - [Google survey - smart kegging](https://docs.google.com/forms/d/e/1FAIpQLSeBmSriIJJjWXZ5PIyaSrT97ANjI8G2e30hBbDs-IESMP_txg/viewform)
 - [builditwith.me - Keg Cop R (Pink Dolphin)](https://builditwith.me/ideas/2745)
 - [homebrewtalk.com - Viva la Keg Cop R](https://www.homebrewtalk.com/forum/threads/viva-la-keg-cop-r.626401/#post-7973182)
 - [KickStarter - Kegbot](https://www.kickstarter.com/projects/1275337514/kegbot-internet-beer-kegerator)
 
-<a href="useful-links-gallery"></a>
+<a id="useful-links-gallery"></a>
 
 ### Gallery
+
 - [kegbot - Geoff Culp](https://plus.google.com/photos/115760400814871236265/albums/5394711436651802865/5738149282723823026?banner=pwa)
 - [imgur - kegboard case prototype](https://imgur.com/a/M04Lc)
 
-<a href="useful-links-bluno"></a>
+<a id="useful-links-bluno"></a>
 
 ### Bluno
+
 - [Official Bluno site](https://www.dfrobot.com/product-1044.html#.Ur0Tj_Yu5US)
 - [Official Bluno wiki](https://www.dfrobot.com/wiki/index.php/Bluno_SKU:DFR0267#Get_start_with_the_BLUNO)
 
-<a href="todos"></a>
+<a id="todos"></a>
 
 ## TODOs
-

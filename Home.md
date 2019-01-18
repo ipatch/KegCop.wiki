@@ -69,6 +69,12 @@ xcodebuild -exportArchive \
 
 The **KegCop.ipa** will be located within the **DerivedData** directory of the project root.
 
+> Mobile provisioning profiles are located in the below location
+
+```shell
+$HOME/Library/MobileDevice/Provisioning Profiles/
+```
+
 </details>
 
 <a id="how-it-works"></a>

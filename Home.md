@@ -20,9 +20,51 @@
 
 ## News
 
-- KegCop still works on iOS 9.3.5 when run on an [iPod Touch 5G](https://en.wikipedia.org/wiki/IPod_Touch_\(5th_generation\))
-- 1JUN18 The Bluetooth features of KegCop are causing the app to crash on iOS 10.3.x.
-- 26OCT14 The current build of KegCop appears to be working with the latest iOS 8.x.
+- KegCop works on iOS 9.3.5 when run on an [iPod Touch 5G](https://en.wikipedia.org/wiki/IPod_Touch_\(5th_generation\))
+- ~~1JUN18 The Bluetooth features of KegCop are causing the app to crash on iOS 10.3.x.~~
+
+<a id="building-from-a-cli"></a>
+
+## Building from a CLI
+
+1. Clean the project, ie. removing files associated with prior builds.
+
+```shell
+cd /path/to/KegCop
+xcodebuild clean
+rm -rf DerivedData
+```
+
+> Step **2** is not required
+
+2. Build the app using the **release** configuration
+
+```shell
+xcodebuild -workspace KegCop.xcworkspace \
+-scheme KegCop \
+-destination generic/platform=iOS build
+```
+
+3. Build an archive of the project
+
+```shell
+cd /path/to/git/clone/of/KegCop
+xcodebuild -workspace KegCop.xcworkspace \
+-scheme KegCop \
+-sdk iphoneos \
+archive -archivePath $PWD/DerivedData/KegCop.xcarchive
+```
+
+4. Build an **ipa** from the **xcarchive**
+
+```shell
+xcodebuild -exportArchive \
+-archivePath $PWD/DerivedData/KegCop.xcarchive \
+-exportOptionsPlist $PWD/Resources/exportOptions.plist \
+-exportPath $PWD/DerivedData
+```
+
+The **KegCop.ipa** will be located within the **DerivedData** directory of the project root.
 
 <a id="how-it-works"></a>
 

@@ -27,6 +27,9 @@
 
 ## Building from a CLI
 
+<details>
+<summary>Building 🔨 from a CLI ⌨️</summary>
+
 1. Clean the project, ie. removing files associated with prior builds.
 
 ```shell
@@ -65,6 +68,8 @@ xcodebuild -exportArchive \
 ```
 
 The **KegCop.ipa** will be located within the **DerivedData** directory of the project root.
+
+</details>
 
 <a id="how-it-works"></a>
 

@@ -148,7 +148,7 @@ Some useful tools for getting an iOS device into DFU mode
 
 ### Friends of KegCop
 
-- [brewskey.com/](https://brewskey.com/)
+- [brewskey.com](https://brewskey.com/)
 - [GitHub - kegcopr](https://github.com/ipatch/kegcopr)
 - [GitHub - RaspberryPints](https://github.com/RaspberryPints/RaspberryPints)
 
@@ -157,7 +157,6 @@ Some useful tools for getting an iOS device into DFU mode
 ### Survey
 
 - [Google survey - smart kegging](https://docs.google.com/forms/d/e/1FAIpQLSeBmSriIJJjWXZ5PIyaSrT97ANjI8G2e30hBbDs-IESMP_txg/viewform)
-- [builditwith.me - Keg Cop R (Pink Dolphin)](https://builditwith.me/ideas/2745)
 - [homebrewtalk.com - Viva la Keg Cop R](https://www.homebrewtalk.com/forum/threads/viva-la-keg-cop-r.626401/#post-7973182)
 - [KickStarter - Kegbot](https://www.kickstarter.com/projects/1275337514/kegbot-internet-beer-kegerator)
 

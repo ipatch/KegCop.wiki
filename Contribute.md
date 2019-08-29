@@ -18,6 +18,8 @@ git clone --depth=1 <urlOfForkedRepo>
 gem install cocoapods
 ```
 
+> Take a walk outside for a minute or two as this could take a while.
+
 4. After installing cocoapods run the following commands in the root of the project.<br />
 
 ```shell

@@ -1,6 +1,7 @@
-<a id="contents"></a>
 
 ## Contents
+
+<a id="contents"></a>
 
 - [News](#news)
 - [How it Works](#how-it-works)
@@ -23,9 +24,10 @@
 - KegCop works on iOS 9.3.5 when run on an [iPod Touch 5G](https://en.wikipedia.org/wiki/IPod_Touch_\(5th_generation\))
 - ~~1JUN18 The Bluetooth features of KegCop are causing the app to crash on iOS 10.3.x.~~
 
-<a id="building-from-a-cli"></a>
 
 ## Building from a CLI
+
+<a id="building-from-a-cli"></a>
 
 <details>
 <summary>Building 🔨 from a CLI ⌨️</summary>
@@ -87,13 +89,14 @@ An iPod Touch 5G communicates with a BLuno microcontroller via Bluetooth 4.0 Low
 - KegCop demo video 👆
 - [YouTube - KegCop _How it works_](https://www.youtube.com/watch?v=tNWhGGUwZjg)
 
-<a id="hardware"></a>
 
 ### Hardware
 
-<a id="hardware-ios-device"></a>
+<a id="hardware"></a>
 
 #### iOS device
+
+<a id="hardware-ios-device"></a>
 
 Presently the current iOS device I have running KegCop is an **iPod Touch 5G A1421**
 
@@ -114,9 +117,9 @@ Some useful tools for getting an iOS device into DFU mode
 - [Kegboard DIY Assembly Guide](https://www.kegbot.org/docs/kegboard-assembly/)
 - [Kegboard Shield OSH Park](https://oshpark.com/shared_projects/0jp07k0y)
 
-<a id="fittings-for-wiring-a-flow-meter"></a>
-
 #### Fittings for wiring a flow meter
+
+<a id="fittings-for-wiring-a-flow-meter"></a>
 
 - [John Guest Male Connector BSPT - 3/8 x 1/4 BSPT](https://www.freshwatersystems.com/p-2341-john-guest-male-connector-bspt-38-x-14-bspt.aspx)
 - [John Guest Female Adapter NPTF - 3/8 x 1/4 NPTF](https://www.freshwatersystems.com/p-2508-john-guest-female-adapter-nptf-38-x-14-nptf.aspx)
@@ -126,54 +129,57 @@ Some useful tools for getting an iOS device into DFU mode
 - [Kegboard shield](https://oshpark.com/shared_projects/0jp07k0y)
 - [Kegboard coaster](https://oshpark.com/shared_projects/pQYAw4Fq)
 
-<a id="working-with-usb"></a>
-
 ## Working with USB
+
+<a id="working-with-usb"></a>
 
 - A USB port provides ~ 5V _Volts_ and 500 mA milliAmps to a port, regardless of whether the port is USB 1.1 or USB 2.0
 
-<a id="useful-links"></a>
 
 ## Useful Links
 
+<a id="useful-links"></a>
+
 - [**paletton.com**](http://paletton.com/#uid=11q0u0klIw0bVNVO5rIqhtBKqcz)
 
-<a id="commercial-solutions"></a>
 
 ### Commercial Solutions
 
+<a id="commercial-solutions"></a>
+
 - [pourtab](https://www.tabology.com/self-serve-systems/pourtab)
 
-<a id="useful-links-friends-of-kegcop"></a>
-
 ### Friends of KegCop
+
+<a id="useful-links-friends-of-kegcop"></a>
 
 - [brewskey.com](https://brewskey.com/)
 - [GitHub - kegcopr](https://github.com/ipatch/kegcopr)
 - [GitHub - RaspberryPints](https://github.com/RaspberryPints/RaspberryPints)
 
-<a id="useful-links-survey"></a>
-
 ### Survey
+
+<a id="useful-links-survey"></a>
 
 - [Google survey - smart kegging](https://docs.google.com/forms/d/e/1FAIpQLSeBmSriIJJjWXZ5PIyaSrT97ANjI8G2e30hBbDs-IESMP_txg/viewform)
 - [homebrewtalk.com - Viva la Keg Cop R](https://www.homebrewtalk.com/forum/threads/viva-la-keg-cop-r.626401/#post-7973182)
 - [KickStarter - Kegbot](https://www.kickstarter.com/projects/1275337514/kegbot-internet-beer-kegerator)
 
-<a id="useful-links-gallery"></a>
-
 ### Gallery
 
-- [kegbot - Geoff Culp](https://plus.google.com/photos/115760400814871236265/albums/5394711436651802865/5738149282723823026?banner=pwa)
+<a id="useful-links-gallery"></a>
+
+- [~~kegbot - Geoff Culp~~ 🪦](https://plus.google.com/photos/115760400814871236265/albums/5394711436651802865/5738149282723823026?banner=pwa)
 - [imgur - kegboard case prototype](https://imgur.com/a/M04Lc)
 
-<a id="useful-links-bluno"></a>
 
 ### Bluno
+
+<a id="useful-links-bluno"></a>
 
 - [Official Bluno site](https://www.dfrobot.com/product-1044.html#.Ur0Tj_Yu5US)
 - [Official Bluno wiki](https://www.dfrobot.com/wiki/index.php/Bluno_SKU:DFR0267#Get_start_with_the_BLUNO)
 
-<a id="todos"></a>
-
 ## TODOs
+
+<a id="todos"></a>
